@@ -1,0 +1,17 @@
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=49ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=96ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=53ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=47ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=229ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=42ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=337ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=49ms TTL=111
+Reply from 8.8.8.8: bytes=32 time=63ms TTL=111
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 10, Received = 10, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 42ms, Maximum = 337ms, Average = 104ms
